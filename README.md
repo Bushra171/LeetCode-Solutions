@@ -6,6 +6,7 @@ My daily LeetCode problem-solving solutions using Python.
 ## Math
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Bit Manipulation
 |  |
@@ -28,4 +29,9 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+| [0412-fizz-buzz](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+## Simulation
+|  |
+| ------- |
+| [0412-fizz-buzz](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 <!---LeetCode Topics End-->
