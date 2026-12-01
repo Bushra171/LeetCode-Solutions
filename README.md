@@ -19,6 +19,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [0011-container-with-most-water](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0643-maximum-average-subarray-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -45,6 +46,7 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [3162-find-the-number-of-good-pairs-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 ## Sorting
 |  |
 | ------- |
