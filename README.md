@@ -17,6 +17,7 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
+| [0643-maximum-average-subarray-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 ## Two Pointers
 |  |
 | ------- |
@@ -35,4 +36,8 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
+## Sliding Window
+|  |
+| ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 <!---LeetCode Topics End-->
