@@ -16,6 +16,7 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [2401-longest-nice-subarray](https://github.com/Bushra171/LeetCode-Solutions/tree/master/2401-longest-nice-subarray) |
 ## Array
 |  |
 | ------- |
@@ -25,6 +26,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [1004-max-consecutive-ones-iii](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2401-longest-nice-subarray](https://github.com/Bushra171/LeetCode-Solutions/tree/master/2401-longest-nice-subarray) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 ## Two Pointers
 |  |
@@ -51,6 +53,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [0643-maximum-average-subarray-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
+| [2401-longest-nice-subarray](https://github.com/Bushra171/LeetCode-Solutions/tree/master/2401-longest-nice-subarray) |
 ## Hash Table
 |  |
 | ------- |
