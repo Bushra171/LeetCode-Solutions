@@ -28,6 +28,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1480-running-sum-of-1d-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2401-longest-nice-subarray](https://github.com/Bushra171/LeetCode-Solutions/tree/master/2401-longest-nice-subarray) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 ## Two Pointers
@@ -88,6 +89,7 @@ My daily LeetCode problem-solving solutions using Python.
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1480-running-sum-of-1d-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 ## Dynamic Programming
 |  |
 | ------- |
