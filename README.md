@@ -26,6 +26,7 @@ My daily LeetCode problem-solving solutions using Python.
 | ------- |
 | [0011-container-with-most-water](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0525-contiguous-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
@@ -74,6 +75,7 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0525-contiguous-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1207-unique-number-of-occurrences](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
@@ -98,6 +100,7 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0525-contiguous-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
