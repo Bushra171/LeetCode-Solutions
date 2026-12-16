@@ -26,6 +26,7 @@ My daily LeetCode problem-solving solutions using Python.
 | ------- |
 | [0011-container-with-most-water](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
+| [0283-move-zeroes](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0525-contiguous-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0643-maximum-average-subarray-i) |
@@ -44,6 +45,7 @@ My daily LeetCode problem-solving solutions using Python.
 | ------- |
 | [0011-container-with-most-water](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
 | [0125-valid-palindrome](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 ## Greedy
 |  |
 | ------- |
