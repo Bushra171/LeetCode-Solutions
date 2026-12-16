@@ -26,6 +26,7 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0011-container-with-most-water) |
+| [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0283-move-zeroes) |
 | [0523-continuous-subarray-sum](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
@@ -79,6 +80,7 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0523-continuous-subarray-sum](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -90,10 +92,12 @@ My daily LeetCode problem-solving solutions using Python.
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Binary Search
@@ -130,4 +134,12 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
