@@ -36,6 +36,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [0724-find-pivot-index](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0724-find-pivot-index) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1051-height-checker](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1051-height-checker) |
 | [1207-unique-number-of-occurrences](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -93,11 +94,13 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [1051-height-checker](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [1051-height-checker](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1051-height-checker) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Binary Search
@@ -142,4 +145,8 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
+## Bubble Sort
+|  |
+| ------- |
+| [1051-height-checker](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1051-height-checker) |
 <!---LeetCode Topics End-->
