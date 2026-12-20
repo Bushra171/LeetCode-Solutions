@@ -37,6 +37,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1004-max-consecutive-ones-iii](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1051-height-checker](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -86,6 +87,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [0525-contiguous-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1122-relative-sort-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -95,12 +97,14 @@ My daily LeetCode problem-solving solutions using Python.
 | ------- |
 | [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [1051-height-checker](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1122-relative-sort-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [1051-height-checker](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1122-relative-sort-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 ## Binary Search
@@ -149,4 +153,9 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [1051-height-checker](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1051-height-checker) |
+| [1122-relative-sort-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1122-relative-sort-array) |
+## Quicksort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
