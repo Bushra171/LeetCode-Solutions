@@ -44,6 +44,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [2401-longest-nice-subarray](https://github.com/Bushra171/LeetCode-Solutions/tree/master/2401-longest-nice-subarray) |
+| [2418-sort-the-people](https://github.com/Bushra171/LeetCode-Solutions/tree/master/2418-sort-the-people) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 ## Two Pointers
 |  |
@@ -63,6 +64,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [0412-fizz-buzz](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0412-fizz-buzz) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2418-sort-the-people](https://github.com/Bushra171/LeetCode-Solutions/tree/master/2418-sort-the-people) |
 ## Simulation
 |  |
 | ------- |
@@ -91,6 +93,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [1207-unique-number-of-occurrences](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2418-sort-the-people](https://github.com/Bushra171/LeetCode-Solutions/tree/master/2418-sort-the-people) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/Bushra171/LeetCode-Solutions/tree/master/3162-find-the-number-of-good-pairs-i) |
 ## Sorting
 |  |
@@ -99,6 +102,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [1051-height-checker](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1122-relative-sort-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2418-sort-the-people](https://github.com/Bushra171/LeetCode-Solutions/tree/master/2418-sort-the-people) |
 ## Counting Sort
 |  |
 | ------- |
