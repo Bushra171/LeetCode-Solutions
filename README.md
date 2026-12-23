@@ -29,6 +29,7 @@ My daily LeetCode problem-solving solutions using Python.
 | [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
 | [0209-minimum-size-subarray-sum](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0209-minimum-size-subarray-sum) |
 | [0283-move-zeroes](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0283-move-zeroes) |
+| [0414-third-maximum-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [0523-continuous-subarray-sum](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -99,6 +100,7 @@ My daily LeetCode problem-solving solutions using Python.
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0169-majority-element) |
+| [0414-third-maximum-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/0414-third-maximum-number) |
 | [1051-height-checker](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1122-relative-sort-array) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Bushra171/LeetCode-Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
